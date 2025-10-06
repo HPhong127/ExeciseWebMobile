@@ -1,0 +1,7 @@
+<resources>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="blue_main">#2196F3</color>
+    <color name="red_button">#E53935</color>
+    <color name="gray_hint">#AAAAAA</color>
+</resources>
